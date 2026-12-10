@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>호주에서 어떤 공부를 해 보고 싶으세요? | 에듀영 EduYoung</title>
+<meta name="description" content="1998년 브리즈번에서 시작한 호주 전문 유학원 에듀영. 도시·전공·시작 시기·예산을 한 문장으로 물어보면 유학 계획을 같이 짜 드려요.">
+<meta name="theme-color" content="#242425">
+<link rel="icon" href="brand/eduyoung-symbol-u-color.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700&family=Noto+Serif+KR:wght@700&display=swap">
+<link rel="preload" as="image" href="img/water-960.webp" imagesrcset="img/water-960.webp 960w, img/water-1800.webp 1800w" imagesizes="100vw">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/v2.css">
+<script>
+  // Decide before first paint whether the opening sequence plays (once per visit, never under reduced motion).
+  (function () {
+    var d = document.documentElement;
+    var rm = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var seen = false; try { seen = sessionStorage.getItem('eyfd27v2:opening') === '1'; } catch (e) {}
+    var saved = false; try { saved = !!localStorage.getItem('eyfd27v2:plan') && location.hash === '#itinerary'; } catch (e) {}
+    if (!rm && !seen && !saved && !/[?&]still=1/.test(location.search)) d.classList.add('seq');
+    d.classList.add('js');
+  })();
+</script>
+</head>
+<body>
+<a class="skip" href="#q">질문 입력으로 바로 가기</a>
+
+<header class="hdr" id="hdr">
+  <a class="hdr__logo" href="./" aria-label="에듀영 EduYoung 처음으로"><img src="brand/eduyoung-inline-color.svg" alt="EduYoung" width="132" height="27"></a>
+  <nav class="hdr__nav" aria-label="주요 메뉴">
+    <a class="hdr__link" id="navSaved" href="#itinerary" hidden>저장한 계획</a>
+    <a class="hdr__human" href="#consult">상담</a>
+  </nav>
+</header>
+
+<main id="main">
+  <!-- ============ 1 · Opening: 07:40, on the way to the first class (Sydney) ============ -->
+  <section class="fo" id="top" aria-labelledby="h1">
+    <div class="route" id="route" role="img" aria-label="예시로 그린 시드니의 아침. 오전 7시 40분, 페리를 타고 하버를 건너 조지 스트리트를 지나 대학 캠퍼스에 도착하는 첫 수업 가는 길이에요.">
+      <div class="route__p" data-i="0"><div class="route__m"><span class="route__n" aria-hidden="true">1</span><img src="img/water-960.webp" srcset="img/water-960.webp 960w, img/water-1800.webp 1800w" sizes="100vw" width="1800" height="1192" alt="" fetchpriority="high"></div></div>
+      <div class="route__p" data-i="1"><div class="route__m"><span class="route__n" aria-hidden="true">2</span><img src="img/george-960.webp" srcset="img/george-960.webp 960w, img/george-1800.webp 1800w" sizes="100vw" width="1800" height="1200" alt=""></div></div>
+      <div class="route__p" data-i="2"><div class="route__m"><span class="route__n" aria-hidden="true">3</span><img src="img/campus-960.webp" srcset="img/campus-960.webp 960w, img/campus-1800.webp 1800w" sizes="100vw" width="1800" height="1201" alt=""></div></div>
+      <div class="slip" id="slip" aria-hidden="true">
+        <div class="slip__block">
+                    <dl class="slip__rows">
+            <div><dt>시작</dt><dd>2028년 2월</dd></div>
+            <div><dt>비교</dt><dd>시드니 · 멜버른</dd></div>
+            <div><dt>다음 확인</dt><dd>2월 개강 학교·학비, 담당 상담사 연결</dd></div>
+          </dl>
+          <p class="slip__tag">내 계획표 예시</p>
+        </div>
+        <p class="slip__cap"><b class="slip__t">오전 7:40</b><span class="slip__p">시드니, 첫 수업 가는 길</span><span class="slip__step"><span class="slip__dots" aria-hidden="true"><i></i><i></i><i class="on"></i></span><span id="slipStep">캠퍼스 도착</span></span></p>
+      </div>
+      <button type="button" class="route__replay" id="replay" hidden>아침 다시 보기</button>
+    </div>
+
+    <div class="fo__paper">
+      <div class="fo__head">
+        <h1 id="h1" class="fo__title">호주에서 어떤 공부를<br> 해 보고 싶으세요?</h1>
+        <p class="fo__lead">관심 있는 분야나 도시만 적어도 괜찮아요. 내&nbsp;조건에 맞춘 유학 계획표를 바로 만들어 드려요.</p>
+      </div>
+      <form class="ask" id="ask" novalidate>
+        <label class="ask__who" for="q"><img src="brand/eduyoung-symbol-u-color.svg" alt="" width="22" height="22"><span>에듀영 AI 상담사 <b>유미</b>에게 물어보기</span></label>
+        <textarea id="q" name="q" rows="2" autocomplete="off" enterkeyhint="send" aria-describedby="askNote" placeholder="예) 멜버른에서 디자인을 공부하고 싶은데 어디서 시작하면 될까요?"></textarea>
+        <p class="ask__err" id="askErr" role="alert" hidden>궁금한 것을 한 줄 적어 주세요.</p>
+        <div class="ask__acts">
+          <button class="btn btn--primary" type="submit">내 계획 알아보기</button>
+          <a class="ask__human" href="#consult">상담사와 이야기하기</a>
+        </div>
+        <p class="ask__note" id="askNote">입력한 내용은 이 기기에만 저장돼요.</p>
+      </form>
+      <p class="saved-note" id="savedNote" hidden></p>
+    </div>
+  </section>
+
+  <!-- ============ 2 · Question → plan ============ -->
+  <section class="plan" id="plan" aria-labelledby="planH" hidden>
+    <div class="wrap">
+      <h2 class="sr" id="planH">질문과 비교</h2>
+      <div class="q" id="quote"></div>
+      <div class="conds" id="conds" role="group" aria-label="계획 조건 · 눌러서 바꾸기"></div>
+      <div class="editor" id="editor" hidden></div>
+      <p class="recalc" id="recalc" aria-live="polite"></p>
+      <div class="yumi" id="yumi" aria-live="polite"></div>
+      <div class="cmp" id="cmp"></div>
+      <div class="routes" id="routes"></div>
+      <form class="follow" id="follow" novalidate>
+        <label for="q2" class="follow__label">유미에게 이어서 묻기</label>
+        <div class="ask__row">
+          <textarea id="q2" rows="1" enterkeyhint="send" placeholder="예) 시작을 2028년 2월로 바꾸면요?"></textarea>
+          <button class="btn btn--dark" type="submit">물어보기</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============ 3 · Itinerary ============ -->
+  <section class="iti" id="itinerary" aria-labelledby="itiH" hidden>
+    <div class="wrap" id="itiBody"></div>
+  </section>
+
+  <!-- ============ Consultant ============ -->
+  <section class="consult" id="consult" aria-labelledby="consultH">
+    <div class="wrap" id="consultBody">
+      <h2 id="consultH" class="sec-title">상담사와 바로 이야기하기</h2>
+      <p class="sec-lead">계획이 없어도 괜찮아요. 브리즈번 본사로 전화하시거나 에듀영 문의 페이지에 남겨 주시면 상담사가 연락드려요. 상담과 입학 수속은 무료예요.</p>
+      <p class="sec-note">유미는 에듀영의 AI 상담사예요. 학비·입학·비자 조건은 담당 상담사가 학교 기준으로 다시 확인해 드려요. 상담 요청을 보내기 전까지 입력한 내용은 이 기기에만 저장돼요.</p>
+      <ul class="channels">
+        <li><span class="channels__k">전화</span><a href="tel:+61730127200">(+61) 07 3012 7200</a><small>브리즈번 본사</small></li>
+        <li><span class="channels__k">문의 남기기</span><a href="https://eduyoung.com/contact-us/" rel="noopener">eduyoung.com 문의하기</a><small>에듀영 홈페이지의 문의 양식</small></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="ftr">
+  <div class="wrap ftr__in">
+    <div class="ftr__brand">
+      <img src="brand/eduyoung-stacked-core-reverse.svg" alt="EduYoung 에듀영" width="150" height="83">
+      <p class="ftr__line">호주 유학, 그다음까지 함께 생각합니다.<br><span lang="en">Your Australia Starts Here · Since 1998</span></p>
+    </div>
+    <div class="ftr__offices">
+      <p><b>브리즈번 본사</b><br>L1, 233 Albert St, Brisbane QLD 4000<br><a href="tel:+61730127200">(+61) 07 3012 7200</a></p>
+      <p><b>시드니 지점</b><br>903/250 Pitt St, Sydney NSW 2000<br><a href="tel:+61280408877">(+61) 02 8040 8877</a></p>
+      <p><a href="https://eduyoung.com/contact-us/" rel="noopener">eduyoung.com 문의하기</a></p>
+    </div>
+    <p class="ftr__ai">유미는 에듀영의 AI 상담사예요. 학비·입학·비자 조건은 담당 상담사가 학교 기준으로 다시 확인해 드려요. 상담 요청을 보내기 전까지 입력한 내용은 이 기기에만 저장돼요.</p>
+    <p class="ftr__credit">첫 화면의 아침은 예시로 그린 장면이에요. 사진: 시드니 하버의 페리와 시드니 대학교 쿼드랭글 — 라이선스 스톡 사진(Shutterstock, 에듀영 사용 권한 보유), 색 보정과 크롭 · 조지 스트리트 — 에듀영 시드니 촬영 사진 · 도착 첫 주(브리즈번 계획) — <a href="https://commons.wikimedia.org/wiki/File:Story_Bridge_and_CityCat_Tugulawa_from_Holman_Street_Ferry_Terminal_Kangaroo_Point_P1290386.jpg" rel="noopener" lang="en">Story Bridge and CityCat Tugulawa from Holman Street Ferry Terminal, Kangaroo Point</a>, John Robert McPherson, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ko" rel="noopener">CC BY-SA 4.0</a>, 흑백 보정과 크롭. 과정 정보: 각 학교 공식 페이지(2026년 12월 10일 확인).</p>
+  </div>
+</footer>
+
+<script src="js/courses.js"></script>
+<script src="js/ey-engine.js"></script>
+<script src="js/opening.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
